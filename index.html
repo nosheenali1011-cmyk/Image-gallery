@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Responsive Image Gallery</h1>
+
+<div class="buttons">
+<button onclick="filterSelection('all')">All</button>
+<button onclick="filterSelection('nature')">Nature</button>
+<button onclick="filterSelection('cars')">Cars</button>
+<button onclick="filterSelection('animals')">Animals</button>
+</div>
+
+<div class="gallery">
+
+<!-- Nature -->
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500" class="image nature" onclick="openLightbox(0)">
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500" class="image nature" onclick="openLightbox(1)">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=500" class="image nature" onclick="openLightbox(2)">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" class="image nature" onclick="openLightbox(3)">
+
+<!-- Cars -->
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=500" class="image cars" onclick="openLightbox(4)">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500" class="image cars" onclick="openLightbox(5)">
+<img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=500" class="image cars" onclick="openLightbox(6)">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500" class="image cars" onclick="openLightbox(7)">
+
+<!-- Animals -->
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500" class="image animals" onclick="openLightbox(8)">
+<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=500" class="image animals" onclick="openLightbox(9)">
+<img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500" class="image animals" onclick="openLightbox(10)">
+<img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=500" class="image animals" onclick="openLightbox(11)">
+
+</div>
+
+<div id="lightbox">
+
+<span class="close" onclick="closeLightbox()">&times;</span>
+
+<button class="prev" onclick="changeImage(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button class="next" onclick="changeImage(1)">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
